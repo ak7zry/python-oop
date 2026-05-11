@@ -1,0 +1,72 @@
+[
+  {
+    "nik": "3201010001",
+    "nama": "Budi Santoso",
+    "alamat": "Jl. Kamboja No. 5 RT 01",
+    "status": "Menikah",
+    "pekerjaan": "PNS"
+  },
+  {
+    "nik": "3201010002",
+    "nama": "Citra Lestari",
+    "alamat": "Jl. Kamboja No. 6 RT 01",
+    "status": "Lajang",
+    "pekerjaan": "Karyawan Swasta"
+  },
+  {
+    "nik": "3201010003",
+    "nama": "Dedi Hermanto",
+    "alamat": "Jl. Kamboja No. 7 RT 01",
+    "status": "Menikah",
+    "pekerjaan": "Wiraswasta"
+  },
+  {
+    "nik": "3201010004",
+    "nama": "Ayu Tingting",
+    "alamat": "Jl. Kamboja No. 8 RT 01",
+    "status": "Lajang",
+    "pekerjaan": "Mahasiswa"
+  },
+  {
+    "nik": "3201010005",
+    "nama": "Fahri Hidayat",
+    "alamat": "Jl. Kamboja No. 9 RT 01",
+    "status": "Menikah",
+    "pekerjaan": "TNI/Polri"
+  },
+  {
+    "nik": "3201010006",
+    "nama": "Gita Dewi",
+    "alamat": "Jl. Mawar No. 1 RT 01",
+    "status": "Menikah",
+    "pekerjaan": "Ibu Rumah Tangga"
+  },
+  {
+    "nik": "3201010007",
+    "nama": "Hadi Pranata",
+    "alamat": "Jl. Mawar No. 2 RT 01",
+    "status": "Menikah",
+    "pekerjaan": "Pensiunan"
+  },
+  {
+    "nik": "3201010008",
+    "nama": "Indah Sari",
+    "alamat": "Jl. Mawar No. 3 RT 01",
+    "status": "Lajang",
+    "pekerjaan": "Guru"
+  },
+  {
+    "nik": "3201010009",
+    "nama": "Joko Widodo",
+    "alamat": "Jl. Mawar No. 4 RT 01",
+    "status": "Menikah",
+    "pekerjaan": "Buruh"
+  },
+  {
+    "nik": "3201010010",
+    "nama": "Kiki Amalia",
+    "alamat": "Jl. Mawar No. 5 RT 01",
+    "status": "Lajang",
+    "pekerjaan": "Pedagang"
+  }
+]

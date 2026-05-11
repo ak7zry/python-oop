@@ -1,0 +1,35 @@
+==============================================================================================
+EXCEPTION HANDLING PENTING DALAM OOP ?
+==============================================================================================
+^^ Dalam OOP sering bekerja dengan object yang kompleks yang bisa mengalami error conditions
+^^ Exception Handling bisa membantu dalam hal :
+    && Protect Object State        : Mencegah object rusak karena error
+    && Provide Meaningful Feedback : User mendapat informasi error yang jelas
+    && Graceful degradation        : Program tetap berjalan meski ada error
+    && Debugging assistance        : Lebih mudah untuk melacak dan memperbaiki bug 
+----------------------------------------------------------------------------------------------
+
+=============================================================================================================
+MEMBUAT EXCEPTION HANDLING (CUSTOM EXCEPTIONS)
+=============================================================================================================
+^^ Sebelumnya pernah beberapa kali menggunakan kata kunci raise >> digunakan untuk membuat exception terjadi
+^^ Kadang diperlukan agar kode berhenti dan ditangkap oleh try except 
+^^ Bisa membuat custom exceptions classes untuk error conditions yang spesifik
+^^ Cara buat : perlu Subclass dari class Exception
+-------------------------------------------------------------------------------------------------------------
+========================================================================================
+BEST PRACTICES EXCEPTION HANDLING
+========================================================================================
+^^ Specific Exception       : Buat custom exception classes untuk jenis error berbeda
+^^ Fail Fast                : Validasi input di awal method
+    -----------------------------------------------------
+    def transfer(self,amount):
+        if amount > self.balance:
+            raise BalanceNotEnough("Saldo Tidak Cukup")
+        self.balance -= amount
+    -----------------------------------------------------
+^^ Protect Object State     : Jangan biarkan object corrupt karena error
+^^ Meaningful Message       : Pesan error yang informatif
+^^ Log Exceptions           : Track error untuk Debugging
+^^ Don't Catch All          : Hanya tangkap exception yang bisa ditangani
+-----------------------------------------------------------------------------------------
